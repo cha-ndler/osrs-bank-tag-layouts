@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-10-20T21:53:35Z",
-  "activityCount": 106,
-  "layoutCount": 350,
+  "generatedAt": "2026-12-25T17:14:18Z",
+  "activityCount": 107,
+  "layoutCount": 363,
   "activities": [
     {
       "activity": "Abyss",
@@ -16,32 +16,32 @@
       "slug": "abyssal-sire",
       "file": "data/abyssal-sire.json",
       "variantCount": 8,
-      "sourceRevId": 15323806,
-      "contentHash": "39424aeee30a9a60"
+      "sourceRevId": 15437900,
+      "contentHash": "8a6d704317a9293c"
     },
     {
       "activity": "Adamant dragon",
       "slug": "adamant-dragon",
       "file": "data/adamant-dragon.json",
       "variantCount": 4,
-      "sourceRevId": 15357788,
-      "contentHash": "2d85112a7fec8295"
+      "sourceRevId": 15396610,
+      "contentHash": "3dc7cf652a1a96ff"
     },
     {
       "activity": "Alchemical Hydra",
       "slug": "alchemical-hydra",
       "file": "data/alchemical-hydra.json",
       "variantCount": 3,
-      "sourceRevId": 15357786,
-      "contentHash": "4110afd0f461444b"
+      "sourceRevId": 15431101,
+      "contentHash": "d38e45d83dd22917"
     },
     {
       "activity": "Amoxliatl",
       "slug": "amoxliatl",
       "file": "data/amoxliatl.json",
       "variantCount": 1,
-      "sourceRevId": 15329075,
-      "contentHash": "f9ebf2d700ffc7fa"
+      "sourceRevId": 15399415,
+      "contentHash": "4f7ba1c68764e7c5"
     },
     {
       "activity": "Aquanite",
@@ -56,8 +56,8 @@
       "slug": "araxxor",
       "file": "data/araxxor.json",
       "variantCount": 2,
-      "sourceRevId": 15339746,
-      "contentHash": "8e231459a11700e3"
+      "sourceRevId": 15440732,
+      "contentHash": "6251a99e000854e0"
     },
     {
       "activity": "Artio",
@@ -104,8 +104,8 @@
       "slug": "brutal-black-dragon",
       "file": "data/brutal-black-dragon.json",
       "variantCount": 2,
-      "sourceRevId": 15325486,
-      "contentHash": "dbef43ebd86e151e"
+      "sourceRevId": 15440042,
+      "contentHash": "d549a94bfc162975"
     },
     {
       "activity": "Brutus",
@@ -136,8 +136,8 @@
       "slug": "cerberus",
       "file": "data/cerberus.json",
       "variantCount": 2,
-      "sourceRevId": 15320707,
-      "contentHash": "cb0a4b7d0ba832f6"
+      "sourceRevId": 15431071,
+      "contentHash": "817c7fc6ba97e53e"
     },
     {
       "activity": "Chambers of Xeric",
@@ -192,16 +192,16 @@
       "slug": "commander-zilyana",
       "file": "data/commander-zilyana.json",
       "variantCount": 2,
-      "sourceRevId": 15356593,
-      "contentHash": "6ac07fc23ae69784"
+      "sourceRevId": 15434780,
+      "contentHash": "abb11ba5752bd0a6"
     },
     {
       "activity": "Corporeal Beast",
       "slug": "corporeal-beast",
       "file": "data/corporeal-beast.json",
-      "variantCount": 6,
-      "sourceRevId": 15315712,
-      "contentHash": "97c6bc8bdfdaa32a"
+      "variantCount": 7,
+      "sourceRevId": 15399011,
+      "contentHash": "d575cdf0de50790b"
     },
     {
       "activity": "Crazy archaeologist",
@@ -232,8 +232,8 @@
       "slug": "demonic-gorilla",
       "file": "data/demonic-gorilla.json",
       "variantCount": 5,
-      "sourceRevId": 15329349,
-      "contentHash": "d515e9557a89a0f3"
+      "sourceRevId": 15404591,
+      "contentHash": "f81c7388830a926c"
     },
     {
       "activity": "Deranged archaeologist",
@@ -255,9 +255,9 @@
       "activity": "Duke Sucellus",
       "slug": "duke-sucellus",
       "file": "data/duke-sucellus.json",
-      "variantCount": 1,
-      "sourceRevId": 15372792,
-      "contentHash": "58aa0274c90c5aa3"
+      "variantCount": 2,
+      "sourceRevId": 15428729,
+      "contentHash": "4d44c54e87599137"
     },
     {
       "activity": "Ecumenical key",
@@ -296,24 +296,24 @@
       "slug": "gemstone-crab",
       "file": "data/gemstone-crab.json",
       "variantCount": 10,
-      "sourceRevId": 15365918,
-      "contentHash": "3a95a2f4facacf7f"
+      "sourceRevId": 15434239,
+      "contentHash": "6539571393d425d6"
     },
     {
       "activity": "General Graardor",
       "slug": "general-graardor",
       "file": "data/general-graardor.json",
       "variantCount": 8,
-      "sourceRevId": 15328579,
-      "contentHash": "d885b0a464882c67"
+      "sourceRevId": 15402176,
+      "contentHash": "9e0d698cf9995533"
     },
     {
       "activity": "Giant Mole",
       "slug": "giant-mole",
       "file": "data/giant-mole.json",
       "variantCount": 5,
-      "sourceRevId": 15361945,
-      "contentHash": "9bc446d08963174d"
+      "sourceRevId": 15428675,
+      "contentHash": "9a2db851e5b328fe"
     },
     {
       "activity": "Gout tuber",
@@ -336,8 +336,8 @@
       "slug": "grotesque-guardians",
       "file": "data/grotesque-guardians.json",
       "variantCount": 4,
-      "sourceRevId": 15307248,
-      "contentHash": "5e79aae1825f1c92"
+      "sourceRevId": 15438994,
+      "contentHash": "41109f9a998504b8"
     },
     {
       "activity": "Guardians of the Rift",
@@ -384,24 +384,24 @@
       "slug": "inferno",
       "file": "data/inferno.json",
       "variantCount": 4,
-      "sourceRevId": 15324405,
-      "contentHash": "d731267ca2557db9"
+      "sourceRevId": 15438356,
+      "contentHash": "c699812e4fe5d92e"
     },
     {
       "activity": "K'ril Tsutsaroth",
       "slug": "kril-tsutsaroth",
       "file": "data/kril-tsutsaroth.json",
       "variantCount": 5,
-      "sourceRevId": 15317619,
-      "contentHash": "1d6d5b061c1e69d7"
+      "sourceRevId": 15438827,
+      "contentHash": "ff956078cfdafeb7"
     },
     {
       "activity": "Kalphite Queen",
       "slug": "kalphite-queen",
       "file": "data/kalphite-queen.json",
       "variantCount": 4,
-      "sourceRevId": 15324532,
-      "contentHash": "a1a633b47b797833"
+      "sourceRevId": 15429017,
+      "contentHash": "4692675d8cb02846"
     },
     {
       "activity": "King Black Dragon",
@@ -415,17 +415,17 @@
       "activity": "Kraken",
       "slug": "kraken",
       "file": "data/kraken.json",
-      "variantCount": 1,
-      "sourceRevId": 15329069,
-      "contentHash": "c3cccbef34a6323e"
+      "variantCount": 2,
+      "sourceRevId": 15434009,
+      "contentHash": "c64f2c98de8f02bb"
     },
     {
       "activity": "Kree'arra",
       "slug": "kreearra",
       "file": "data/kreearra.json",
       "variantCount": 5,
-      "sourceRevId": 15299717,
-      "contentHash": "0709335e922e5010"
+      "sourceRevId": 15434775,
+      "contentHash": "31a4924ca6356af2"
     },
     {
       "activity": "Krystilia",
@@ -440,24 +440,32 @@
       "slug": "lizardman-shaman",
       "file": "data/lizardman-shaman.json",
       "variantCount": 5,
-      "sourceRevId": 15307096,
-      "contentHash": "0acae85da63440ff"
+      "sourceRevId": 15440832,
+      "contentHash": "812535dc5ee1ebe2"
+    },
+    {
+      "activity": "Loop half of key (moon key)",
+      "slug": "loop-half-of-key-moon-key",
+      "file": "data/loop-half-of-key-moon-key.json",
+      "variantCount": 2,
+      "sourceRevId": 15384598,
+      "contentHash": "95bc792a9d9302f8"
     },
     {
       "activity": "Mad Angel",
       "slug": "mad-angel",
       "file": "data/mad-angel.json",
       "variantCount": 3,
-      "sourceRevId": 15329047,
-      "contentHash": "bf967d2714141d83"
+      "sourceRevId": 15439057,
+      "contentHash": "aa35e65578f25ffe"
     },
     {
       "activity": "Maggot King",
       "slug": "maggot-king",
       "file": "data/maggot-king.json",
       "variantCount": 2,
-      "sourceRevId": 15329112,
-      "contentHash": "e5bdd9991fda7de0"
+      "sourceRevId": 15428982,
+      "contentHash": "52db69e508bd1bf4"
     },
     {
       "activity": "Maniacal monkey",
@@ -496,8 +504,8 @@
       "slug": "nex",
       "file": "data/nex.json",
       "variantCount": 2,
-      "sourceRevId": 15327050,
-      "contentHash": "646de97b484faac1"
+      "sourceRevId": 15429987,
+      "contentHash": "37754cd2e7e09d65"
     },
     {
       "activity": "Nightmare Zone",
@@ -512,16 +520,16 @@
       "slug": "phantom-muspah",
       "file": "data/phantom-muspah.json",
       "variantCount": 3,
-      "sourceRevId": 15319454,
-      "contentHash": "cbbc412b9697f6fb"
+      "sourceRevId": 15420397,
+      "contentHash": "88ce336b8271a13f"
     },
     {
       "activity": "Phosani's Nightmare",
       "slug": "phosanis-nightmare",
       "file": "data/phosanis-nightmare.json",
       "variantCount": 3,
-      "sourceRevId": 15329085,
-      "contentHash": "1c21a73dd9e605eb"
+      "sourceRevId": 15433859,
+      "contentHash": "86d87b03263baa36"
     },
     {
       "activity": "Raw anglerfish",
@@ -552,8 +560,8 @@
       "slug": "royal-titans",
       "file": "data/royal-titans.json",
       "variantCount": 5,
-      "sourceRevId": 15329439,
-      "contentHash": "9482c57e5e09f147"
+      "sourceRevId": 15421817,
+      "contentHash": "a03033fb891d01fb"
     },
     {
       "activity": "Rune dragon",
@@ -568,24 +576,24 @@
       "slug": "sarachnis",
       "file": "data/sarachnis.json",
       "variantCount": 3,
-      "sourceRevId": 15375372,
-      "contentHash": "58f42825aa385e74"
+      "sourceRevId": 15439177,
+      "contentHash": "3d6946527fd14904"
     },
     {
       "activity": "Scorpia",
       "slug": "scorpia",
       "file": "data/scorpia.json",
       "variantCount": 1,
-      "sourceRevId": 15317574,
-      "contentHash": "33b4d291854851bf"
+      "sourceRevId": 15420176,
+      "contentHash": "034fb7f61040ed15"
     },
     {
       "activity": "Scurrius",
       "slug": "scurrius",
       "file": "data/scurrius.json",
       "variantCount": 6,
-      "sourceRevId": 15321408,
-      "contentHash": "9fb62f415f0393a6"
+      "sourceRevId": 15435394,
+      "contentHash": "495ce797664a8841"
     },
     {
       "activity": "Shades of Mort'ton (minigame)",
@@ -608,8 +616,8 @@
       "slug": "skeletal-wyvern",
       "file": "data/skeletal-wyvern.json",
       "variantCount": 7,
-      "sourceRevId": 15370340,
-      "contentHash": "50e99b6522d0c80f"
+      "sourceRevId": 15421993,
+      "contentHash": "2e3bcd4114bbc2be"
     },
     {
       "activity": "Skotizo",
@@ -656,16 +664,16 @@
       "slug": "tempoross",
       "file": "data/tempoross.json",
       "variantCount": 4,
-      "sourceRevId": 15328452,
-      "contentHash": "94a2982bdca3921e"
+      "sourceRevId": 15432811,
+      "contentHash": "745bfb1b91179d8e"
     },
     {
       "activity": "The Fractured Archive",
       "slug": "the-fractured-archive",
       "file": "data/the-fractured-archive.json",
-      "variantCount": 1,
-      "sourceRevId": 15378044,
-      "contentHash": "8ec182f86cc2c07b"
+      "variantCount": 6,
+      "sourceRevId": 15440982,
+      "contentHash": "d635730fd95d4a00"
     },
     {
       "activity": "The Gauntlet",
@@ -680,56 +688,56 @@
       "slug": "the-hueycoatl",
       "file": "data/the-hueycoatl.json",
       "variantCount": 1,
-      "sourceRevId": 15329077,
-      "contentHash": "2b5e02a20a24f53f"
+      "sourceRevId": 15423972,
+      "contentHash": "d5967edc50c81809"
     },
     {
       "activity": "The Leviathan",
       "slug": "the-leviathan",
       "file": "data/the-leviathan.json",
       "variantCount": 2,
-      "sourceRevId": 15327684,
-      "contentHash": "c18ee9d8754b36ef"
+      "sourceRevId": 15435017,
+      "contentHash": "313d2deb019352d1"
     },
     {
       "activity": "The Mimic",
       "slug": "the-mimic",
       "file": "data/the-mimic.json",
       "variantCount": 3,
-      "sourceRevId": 15357787,
-      "contentHash": "b0dc16b1af7b90db"
+      "sourceRevId": 15430794,
+      "contentHash": "5e23c02b05aabf2f"
     },
     {
       "activity": "The Nightmare",
       "slug": "the-nightmare",
       "file": "data/the-nightmare.json",
       "variantCount": 2,
-      "sourceRevId": 15316260,
-      "contentHash": "e916b8079ed3edfb"
+      "sourceRevId": 15436164,
+      "contentHash": "619e704d475bc34b"
     },
     {
       "activity": "The Whisperer",
       "slug": "the-whisperer",
       "file": "data/the-whisperer.json",
-      "variantCount": 1,
-      "sourceRevId": 15326967,
-      "contentHash": "606cd394d63bd7f8"
+      "variantCount": 2,
+      "sourceRevId": 15437576,
+      "contentHash": "57fc8a09c98a817e"
     },
     {
       "activity": "Theatre of Blood",
       "slug": "theatre-of-blood",
       "file": "data/theatre-of-blood.json",
       "variantCount": 5,
-      "sourceRevId": 15372089,
-      "contentHash": "196454ab38a3d7ae"
+      "sourceRevId": 15434605,
+      "contentHash": "325471c11a36a72b"
     },
     {
       "activity": "Thermonuclear smoke devil",
       "slug": "thermonuclear-smoke-devil",
       "file": "data/thermonuclear-smoke-devil.json",
       "variantCount": 4,
-      "sourceRevId": 15318150,
-      "contentHash": "1bc3d44e6ed69080"
+      "sourceRevId": 15434113,
+      "contentHash": "d182283c272c77e0"
     },
     {
       "activity": "Tithe Farm",
@@ -768,8 +776,8 @@
       "slug": "tzhaar-fight-cave",
       "file": "data/tzhaar-fight-cave.json",
       "variantCount": 4,
-      "sourceRevId": 15313258,
-      "contentHash": "e6eb4e21d6de47a2"
+      "sourceRevId": 15419343,
+      "contentHash": "56d99615cf0cd5f7"
     },
     {
       "activity": "Vale Totems",
@@ -791,9 +799,9 @@
       "activity": "Venenatis",
       "slug": "venenatis",
       "file": "data/venenatis.json",
-      "variantCount": 3,
-      "sourceRevId": 15330927,
-      "contentHash": "f1533eb5c1a57c9c"
+      "variantCount": 4,
+      "sourceRevId": 15433867,
+      "contentHash": "245b87d411f98499"
     },
     {
       "activity": "Vet'ion",
@@ -808,32 +816,32 @@
       "slug": "vorkath",
       "file": "data/vorkath.json",
       "variantCount": 3,
-      "sourceRevId": 15328632,
-      "contentHash": "cd6a5fe66249037f"
+      "sourceRevId": 15440750,
+      "contentHash": "6a6a3af99513521a"
     },
     {
       "activity": "Vyrewatch Sentinel",
       "slug": "vyrewatch-sentinel",
       "file": "data/vyrewatch-sentinel.json",
       "variantCount": 2,
-      "sourceRevId": 15316282,
-      "contentHash": "46ae75079f9352c2"
+      "sourceRevId": 15429675,
+      "contentHash": "9b7d079fdd26b8ce"
     },
     {
       "activity": "Wintertodt",
       "slug": "wintertodt",
       "file": "data/wintertodt.json",
-      "variantCount": 1,
-      "sourceRevId": 15311172,
-      "contentHash": "d4837272fadb857d"
+      "variantCount": 2,
+      "sourceRevId": 15427689,
+      "contentHash": "1609225f1026a849"
     },
     {
       "activity": "Yama",
       "slug": "yama",
       "file": "data/yama.json",
       "variantCount": 13,
-      "sourceRevId": 15316238,
-      "contentHash": "8dd807711ad23873"
+      "sourceRevId": 15438195,
+      "contentHash": "756c0e8d41f30860"
     },
     {
       "activity": "Zalcano",
