@@ -199,6 +199,7 @@
           28810
         ],
         "shield": [
+          34719,
           22322,
           12954
         ],
@@ -252,6 +253,10 @@
         {
           "name": "Arkan blade",
           "id": 30955
+        },
+        {
+          "name": "Crimson kisten",
+          "id": 33631
         },
         {
           "name": "Saradomin godsword",
@@ -462,6 +467,7 @@
           28810
         ],
         "shield": [
+          34719,
           22322,
           12954
         ],
@@ -515,6 +521,10 @@
         {
           "name": "Arkan blade",
           "id": 30955
+        },
+        {
+          "name": "Crimson kisten",
+          "id": 33631
         },
         {
           "name": "Saradomin godsword",

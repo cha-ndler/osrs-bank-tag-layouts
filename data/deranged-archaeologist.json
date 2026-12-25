@@ -165,6 +165,7 @@
           27251,
           12825,
           25985,
+          6889,
           11924,
           12612
         ],
@@ -200,7 +201,12 @@
       "twoHandedWeapons": [
         27275
       ],
-      "switches": [],
+      "switches": [
+        {
+          "name": "Zorya's tome",
+          "id": 34725
+        }
+      ],
       "supplies": [],
       "prepots": [],
       "warnings": [

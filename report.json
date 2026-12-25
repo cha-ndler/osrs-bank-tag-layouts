@@ -1,13 +1,13 @@
 {
-  "layouts": 350,
-  "completeRatio": 0.8686,
+  "layouts": 363,
+  "completeRatio": 0.8595,
   "completeBaseline": 290,
   "completenessCounts": {
-    "complete": 304,
+    "complete": 312,
     "minimal": 34,
-    "partial": 12
+    "partial": 17
   },
-  "activities": 106,
+  "activities": 107,
   "activityBaseline": 99,
   "layoutBaseline": 330,
   "encodeFailures": [],
@@ -155,13 +155,6 @@
       "gotName": "Prayer potion(4)"
     },
     {
-      "layout": "Alchemical Hydra / Ranged",
-      "position": 31,
-      "sourceName": "{{Cheap prayer}}",
-      "gotId": 2434,
-      "gotName": "Prayer potion(4)"
-    },
-    {
       "layout": "Araxxor / Melee",
       "position": 6,
       "sourceName": "{{Cheap prayer}}",
@@ -1172,6 +1165,62 @@
     {
       "layout": "Corporeal Beast / Dolo",
       "position": 15,
+      "sourceName": "{{Cheap food}}",
+      "gotId": 11936,
+      "gotName": "Dark crab"
+    },
+    {
+      "layout": "Corporeal Beast / Magic - Solo and Duo",
+      "position": 15,
+      "sourceName": "{{Cheap food}}",
+      "gotId": 11936,
+      "gotName": "Dark crab"
+    },
+    {
+      "layout": "Corporeal Beast / Magic - Solo and Duo",
+      "position": 20,
+      "sourceName": "{{Cheap food}}",
+      "gotId": 11936,
+      "gotName": "Dark crab"
+    },
+    {
+      "layout": "Corporeal Beast / Magic - Solo and Duo",
+      "position": 21,
+      "sourceName": "{{Cheap food}}",
+      "gotId": 11936,
+      "gotName": "Dark crab"
+    },
+    {
+      "layout": "Corporeal Beast / Magic - Solo and Duo",
+      "position": 22,
+      "sourceName": "{{Cheap food}}",
+      "gotId": 11936,
+      "gotName": "Dark crab"
+    },
+    {
+      "layout": "Corporeal Beast / Magic - Solo and Duo",
+      "position": 31,
+      "sourceName": "{{Cheap food}}",
+      "gotId": 11936,
+      "gotName": "Dark crab"
+    },
+    {
+      "layout": "Corporeal Beast / Magic - Solo and Duo",
+      "position": 36,
+      "sourceName": "{{Cheap food}}",
+      "gotId": 11936,
+      "gotName": "Dark crab"
+    },
+    {
+      "layout": "Corporeal Beast / Magic - Solo and Duo",
+      "position": 37,
+      "sourceName": "{{Cheap food}}",
+      "gotId": 11936,
+      "gotName": "Dark crab"
+    },
+    {
+      "layout": "Corporeal Beast / Magic - Solo and Duo",
+      "position": 38,
       "sourceName": "{{Cheap food}}",
       "gotId": 11936,
       "gotName": "Dark crab"
@@ -3807,139 +3856,6 @@
       "sourceName": "{{Cheap prayer}}",
       "gotId": 2434,
       "gotName": "Prayer potion(4)"
-    },
-    {
-      "layout": "The Leviathan / Mage (Tumeken's shadow)",
-      "position": 12,
-      "sourceName": "{{Cheap prayer}}",
-      "gotId": 2434,
-      "gotName": "Prayer potion(4)"
-    },
-    {
-      "layout": "The Leviathan / Mage (Tumeken's shadow)",
-      "position": 13,
-      "sourceName": "{{Cheap prayer}}",
-      "gotId": 2434,
-      "gotName": "Prayer potion(4)"
-    },
-    {
-      "layout": "The Leviathan / Mage (Tumeken's shadow)",
-      "position": 14,
-      "sourceName": "{{Cheap prayer}}",
-      "gotId": 2434,
-      "gotName": "Prayer potion(4)"
-    },
-    {
-      "layout": "The Leviathan / Mage (Tumeken's shadow)",
-      "position": 15,
-      "sourceName": "{{Cheap prayer}}",
-      "gotId": 2434,
-      "gotName": "Prayer potion(4)"
-    },
-    {
-      "layout": "The Leviathan / Mage (Tumeken's shadow)",
-      "position": 28,
-      "sourceName": "{{Cheap food}}",
-      "gotId": 11936,
-      "gotName": "Dark crab"
-    },
-    {
-      "layout": "The Leviathan / Mage (Tumeken's shadow)",
-      "position": 29,
-      "sourceName": "{{Cheap food}}",
-      "gotId": 11936,
-      "gotName": "Dark crab"
-    },
-    {
-      "layout": "The Leviathan / Mage (Tumeken's shadow)",
-      "position": 30,
-      "sourceName": "{{Cheap food}}",
-      "gotId": 11936,
-      "gotName": "Dark crab"
-    },
-    {
-      "layout": "The Leviathan / Mage (Tumeken's shadow)",
-      "position": 31,
-      "sourceName": "{{Cheap food}}",
-      "gotId": 11936,
-      "gotName": "Dark crab"
-    },
-    {
-      "layout": "The Leviathan / Mage (Tumeken's shadow)",
-      "position": 36,
-      "sourceName": "{{Cheap food}}",
-      "gotId": 11936,
-      "gotName": "Dark crab"
-    },
-    {
-      "layout": "The Leviathan / Mage (Tumeken's shadow)",
-      "position": 37,
-      "sourceName": "{{Cheap food}}",
-      "gotId": 11936,
-      "gotName": "Dark crab"
-    },
-    {
-      "layout": "The Leviathan / Mage (Tumeken's shadow)",
-      "position": 38,
-      "sourceName": "{{Cheap food}}",
-      "gotId": 11936,
-      "gotName": "Dark crab"
-    },
-    {
-      "layout": "The Leviathan / Mage (Tumeken's shadow)",
-      "position": 39,
-      "sourceName": "{{Cheap food}}",
-      "gotId": 11936,
-      "gotName": "Dark crab"
-    },
-    {
-      "layout": "The Leviathan / Mage (Tumeken's shadow)",
-      "position": 44,
-      "sourceName": "{{Cheap food}}",
-      "gotId": 11936,
-      "gotName": "Dark crab"
-    },
-    {
-      "layout": "The Leviathan / Mage (Tumeken's shadow)",
-      "position": 45,
-      "sourceName": "{{Cheap food}}",
-      "gotId": 11936,
-      "gotName": "Dark crab"
-    },
-    {
-      "layout": "The Leviathan / Mage (Tumeken's shadow)",
-      "position": 46,
-      "sourceName": "{{Cheap food}}",
-      "gotId": 11936,
-      "gotName": "Dark crab"
-    },
-    {
-      "layout": "The Leviathan / Mage (Tumeken's shadow)",
-      "position": 47,
-      "sourceName": "{{Cheap food}}",
-      "gotId": 11936,
-      "gotName": "Dark crab"
-    },
-    {
-      "layout": "The Leviathan / Mage (Tumeken's shadow)",
-      "position": 52,
-      "sourceName": "{{Cheap food}}",
-      "gotId": 11936,
-      "gotName": "Dark crab"
-    },
-    {
-      "layout": "The Leviathan / Mage (Tumeken's shadow)",
-      "position": 53,
-      "sourceName": "{{Cheap food}}",
-      "gotId": 11936,
-      "gotName": "Dark crab"
-    },
-    {
-      "layout": "The Leviathan / Mage (Tumeken's shadow)",
-      "position": 54,
-      "sourceName": "{{Cheap food}}",
-      "gotId": 11936,
-      "gotName": "Dark crab"
     },
     {
       "layout": "The Leviathan / Range",
@@ -4103,112 +4019,224 @@
       "gotName": "Prayer potion(4)"
     },
     {
-      "layout": "The Whisperer / Inventory recommendations",
+      "layout": "The Whisperer / Lost Souls",
       "position": 13,
       "sourceName": "{{Cheap food}}",
       "gotId": 11936,
       "gotName": "Dark crab"
     },
     {
-      "layout": "The Whisperer / Inventory recommendations",
+      "layout": "The Whisperer / Lost Souls",
       "position": 14,
       "sourceName": "{{Cheap food}}",
       "gotId": 11936,
       "gotName": "Dark crab"
     },
     {
-      "layout": "The Whisperer / Inventory recommendations",
+      "layout": "The Whisperer / Lost Souls",
       "position": 15,
       "sourceName": "{{Cheap food}}",
       "gotId": 11936,
       "gotName": "Dark crab"
     },
     {
-      "layout": "The Whisperer / Inventory recommendations",
+      "layout": "The Whisperer / Lost Souls",
       "position": 21,
       "sourceName": "{{Cheap prayer}}",
       "gotId": 2434,
       "gotName": "Prayer potion(4)"
     },
     {
-      "layout": "The Whisperer / Inventory recommendations",
+      "layout": "The Whisperer / Lost Souls",
       "position": 22,
       "sourceName": "{{Cheap prayer}}",
       "gotId": 2434,
       "gotName": "Prayer potion(4)"
     },
     {
-      "layout": "The Whisperer / Inventory recommendations",
+      "layout": "The Whisperer / Lost Souls",
       "position": 23,
       "sourceName": "{{Cheap prayer}}",
       "gotId": 2434,
       "gotName": "Prayer potion(4)"
     },
     {
-      "layout": "The Whisperer / Inventory recommendations",
+      "layout": "The Whisperer / Lost Souls",
       "position": 28,
       "sourceName": "{{Cheap prayer}}",
       "gotId": 2434,
       "gotName": "Prayer potion(4)"
     },
     {
-      "layout": "The Whisperer / Inventory recommendations",
+      "layout": "The Whisperer / Lost Souls",
       "position": 29,
       "sourceName": "{{Cheap prayer}}",
       "gotId": 2434,
       "gotName": "Prayer potion(4)"
     },
     {
-      "layout": "The Whisperer / Inventory recommendations",
+      "layout": "The Whisperer / Lost Souls",
       "position": 30,
       "sourceName": "{{Cheap prayer}}",
       "gotId": 2434,
       "gotName": "Prayer potion(4)"
     },
     {
-      "layout": "The Whisperer / Inventory recommendations",
+      "layout": "The Whisperer / Lost Souls",
       "position": 31,
       "sourceName": "{{Cheap prayer}}",
       "gotId": 2434,
       "gotName": "Prayer potion(4)"
     },
     {
-      "layout": "The Whisperer / Inventory recommendations",
+      "layout": "The Whisperer / Lost Souls",
       "position": 36,
       "sourceName": "{{Cheap prayer}}",
       "gotId": 2434,
       "gotName": "Prayer potion(4)"
     },
     {
-      "layout": "The Whisperer / Inventory recommendations",
+      "layout": "The Whisperer / Lost Souls",
       "position": 37,
       "sourceName": "{{Cheap prayer}}",
       "gotId": 2434,
       "gotName": "Prayer potion(4)"
     },
     {
-      "layout": "The Whisperer / Inventory recommendations",
+      "layout": "The Whisperer / Lost Souls",
       "position": 38,
       "sourceName": "{{Cheap prayer}}",
       "gotId": 2434,
       "gotName": "Prayer potion(4)"
     },
     {
-      "layout": "The Whisperer / Inventory recommendations",
+      "layout": "The Whisperer / Lost Souls",
       "position": 39,
       "sourceName": "{{Cheap prayer}}",
       "gotId": 2434,
       "gotName": "Prayer potion(4)"
     },
     {
-      "layout": "The Whisperer / Inventory recommendations",
+      "layout": "The Whisperer / Lost Souls",
       "position": 44,
       "sourceName": "{{Cheap prayer}}",
       "gotId": 2434,
       "gotName": "Prayer potion(4)"
     },
     {
-      "layout": "The Whisperer / Inventory recommendations",
+      "layout": "The Whisperer / Lost Souls",
+      "position": 45,
+      "sourceName": "{{Cheap prayer}}",
+      "gotId": 2434,
+      "gotName": "Prayer potion(4)"
+    },
+    {
+      "layout": "The Whisperer / Magic",
+      "position": 13,
+      "sourceName": "{{Cheap food}}",
+      "gotId": 11936,
+      "gotName": "Dark crab"
+    },
+    {
+      "layout": "The Whisperer / Magic",
+      "position": 14,
+      "sourceName": "{{Cheap food}}",
+      "gotId": 11936,
+      "gotName": "Dark crab"
+    },
+    {
+      "layout": "The Whisperer / Magic",
+      "position": 15,
+      "sourceName": "{{Cheap food}}",
+      "gotId": 11936,
+      "gotName": "Dark crab"
+    },
+    {
+      "layout": "The Whisperer / Magic",
+      "position": 21,
+      "sourceName": "{{Cheap prayer}}",
+      "gotId": 2434,
+      "gotName": "Prayer potion(4)"
+    },
+    {
+      "layout": "The Whisperer / Magic",
+      "position": 22,
+      "sourceName": "{{Cheap prayer}}",
+      "gotId": 2434,
+      "gotName": "Prayer potion(4)"
+    },
+    {
+      "layout": "The Whisperer / Magic",
+      "position": 23,
+      "sourceName": "{{Cheap prayer}}",
+      "gotId": 2434,
+      "gotName": "Prayer potion(4)"
+    },
+    {
+      "layout": "The Whisperer / Magic",
+      "position": 28,
+      "sourceName": "{{Cheap prayer}}",
+      "gotId": 2434,
+      "gotName": "Prayer potion(4)"
+    },
+    {
+      "layout": "The Whisperer / Magic",
+      "position": 29,
+      "sourceName": "{{Cheap prayer}}",
+      "gotId": 2434,
+      "gotName": "Prayer potion(4)"
+    },
+    {
+      "layout": "The Whisperer / Magic",
+      "position": 30,
+      "sourceName": "{{Cheap prayer}}",
+      "gotId": 2434,
+      "gotName": "Prayer potion(4)"
+    },
+    {
+      "layout": "The Whisperer / Magic",
+      "position": 31,
+      "sourceName": "{{Cheap prayer}}",
+      "gotId": 2434,
+      "gotName": "Prayer potion(4)"
+    },
+    {
+      "layout": "The Whisperer / Magic",
+      "position": 36,
+      "sourceName": "{{Cheap prayer}}",
+      "gotId": 2434,
+      "gotName": "Prayer potion(4)"
+    },
+    {
+      "layout": "The Whisperer / Magic",
+      "position": 37,
+      "sourceName": "{{Cheap prayer}}",
+      "gotId": 2434,
+      "gotName": "Prayer potion(4)"
+    },
+    {
+      "layout": "The Whisperer / Magic",
+      "position": 38,
+      "sourceName": "{{Cheap prayer}}",
+      "gotId": 2434,
+      "gotName": "Prayer potion(4)"
+    },
+    {
+      "layout": "The Whisperer / Magic",
+      "position": 39,
+      "sourceName": "{{Cheap prayer}}",
+      "gotId": 2434,
+      "gotName": "Prayer potion(4)"
+    },
+    {
+      "layout": "The Whisperer / Magic",
+      "position": 44,
+      "sourceName": "{{Cheap prayer}}",
+      "gotId": 2434,
+      "gotName": "Prayer potion(4)"
+    },
+    {
+      "layout": "The Whisperer / Magic",
       "position": 45,
       "sourceName": "{{Cheap prayer}}",
       "gotId": 2434,
@@ -4216,14 +4244,14 @@
     },
     {
       "layout": "Thermonuclear smoke devil / Magic (redemption)",
-      "position": 5,
+      "position": 6,
       "sourceName": "{{Cheap food}}",
       "gotId": 11936,
       "gotName": "Dark crab"
     },
     {
       "layout": "Thermonuclear smoke devil / Magic (redemption)",
-      "position": 6,
+      "position": 7,
       "sourceName": "{{Cheap food}}",
       "gotId": 11936,
       "gotName": "Dark crab"
@@ -4672,13 +4700,6 @@
     {
       "layout": "Vorkath / Ranged (blowpipe)",
       "position": 53,
-      "sourceName": "{{Cheap food}}",
-      "gotId": 11936,
-      "gotName": "Dark crab"
-    },
-    {
-      "layout": "Vorkath / Ranged (blowpipe)",
-      "position": 54,
       "sourceName": "{{Cheap food}}",
       "gotId": 11936,
       "gotName": "Dark crab"
@@ -5090,14 +5111,14 @@
       "'Melee': dropped off-hand Avernic defender - Scythe of Vitur is two-handed"
     ],
     "Amoxliatl/Strategies": [
-      "'Inventory': dropped off-hand Avernic defender - Scythe of Vitur is two-handed"
+      "'Inventory': dropped off-hand Avernic defender - Obligator is two-handed"
     ],
     "Aquanite/Strategies": [
       "1 unpaired {{Equipment}} in 'Melee Slash/Stab' ignored (2 equipment vs 1 inventory)"
     ],
     "Araxxor/Strategies": [
       "1 unpaired {{Equipment}} in 'Fight overview' ignored (no inventory in scope)",
-      "'Melee': dropped off-hand Avernic defender - Scythe of Vitur is two-handed"
+      "'Melee': dropped off-hand Rondache - Obligator is two-handed"
     ],
     "Artio/Strategies": [
       "'Ranged': dropped off-hand Twisted buckler - Webweaver bow is two-handed"
@@ -5132,7 +5153,7 @@
       "'Ranged': dropped off-hand Twisted buckler - Webweaver bow is two-handed"
     ],
     "Cerberus/Strategies": [
-      "'Melee': dropped off-hand Avernic defender - Scythe of Vitur is two-handed"
+      "'Melee': dropped off-hand Avernic defender - Obligator is two-handed"
     ],
     "Chambers of Xeric/Challenge Mode/Strategies": [
       "1 unpaired {{Equipment}} in 'Tekton' ignored (no inventory in scope)",
@@ -5182,13 +5203,14 @@
       "'Inventory': dropped off-hand Avernic defender - Scythe of Vitur is two-handed"
     ],
     "Demonic gorilla/Strategies": [
-      "'Ranged': dropped off-hand Twisted buckler - Twisted bow is two-handed"
+      "'Ranged': dropped off-hand Twisted buckler - Ascension crossbows is two-handed"
     ],
     "Deranged archaeologist/Strategies": [
       "'Magic': dropped off-hand Tome of Fire - Tumeken's shadow is two-handed"
     ],
     "Duke Sucellus/Strategies": [
-      "'Inventory recommendations': dropped off-hand Avernic defender - Scythe of Vitur is two-handed"
+      "'Normal': dropped off-hand Avernic defender - Scythe of Vitur is two-handed",
+      "'Awakened': dropped off-hand Avernic defender - Scythe of Vitur is two-handed"
     ],
     "Ecumenical key/Strategies": [
       "1 unpaired {{Equipment}} in '' ignored (3 equipment vs 2 inventory)"
@@ -5201,11 +5223,13 @@
       "1 unpaired {{Equipment}} in 'High efficiency' ignored (2 equipment vs 1 inventory)"
     ],
     "Gemstone Crab/Strategies": [
-      "'High level': dropped off-hand Twisted buckler - Toxic blowpipe is two-handed"
+      "'High level': dropped off-hand Twisted buckler - Ascension crossbows is two-handed"
     ],
     "General Graardor/Strategies": [
       "'Magic': dropped off-hand Elidinis' ward (f) - Tumeken's shadow is two-handed",
-      "'Ranged': dropped off-hand Dragonfire ward - Bow of Faerdhinen is two-handed",
+      "'Ranged': dropped off-hand Elysian spirit shield - Bow of Faerdhinen is two-handed",
+      "'Melee Attacker': dropped off-hand Avernic defender - Scythe of Vitur is two-handed",
+      "'Ranged Attacker': dropped off-hand Twisted buckler - Ascension crossbows is two-handed",
       "'Magic Attacker': dropped off-hand Elidinis' ward (f) - Tumeken's shadow is two-handed"
     ],
     "Giant Mole/Strategies": [
@@ -5218,7 +5242,7 @@
       "'Ranged': dropped off-hand Anti-dragon shield - Webweaver bow is two-handed"
     ],
     "Grotesque Guardians/Strategies": [
-      "'Melee': dropped off-hand Avernic defender - Scythe of Vitur is two-handed",
+      "'Melee': dropped off-hand Rondache - Scythe of Vitur is two-handed",
       "'Ranged switches': dropped off-hand Twisted buckler - Venator bow is two-handed"
     ],
     "Hespori/Strategies": [
@@ -5226,13 +5250,14 @@
     ],
     "Inferno/Strategies": [
       "'Learner / First cape': dropped off-hand Elysian spirit shield - Toxic blowpipe is two-handed",
-      "'On-Task': dropped off-hand Elidinis' ward (f) - Toxic blowpipe is two-handed",
+      "'On-Task': dropped off-hand Elidinis' ward (f) - Ascension crossbows is two-handed",
       "'Mage tank': dropped off-hand Elidinis' ward (f) - Tumeken's shadow is two-handed"
     ],
     "K'ril Tsutsaroth/Strategies": [
       "'Magic': dropped off-hand Elidinis' ward (f) - Tumeken's shadow is two-handed"
     ],
     "Kalphite Queen/Strategies": [
+      "'High Level / Resetting': dropped off-hand Avernic defender - Obligator is two-handed",
       "'High Level / Resetting': dropped off-hand Elysian spirit shield - Tumeken's shadow is two-handed"
     ],
     "King Black Dragon/Strategies": [
@@ -5242,16 +5267,24 @@
       "1 unpaired {{Equipment}} in 'Crossbow & shield' ignored (2 equipment vs 1 inventory)",
       "1 unpaired {{Equipment}} in 'Gravestone method' ignored (2 equipment vs 1 inventory)"
     ],
+    "Kree'arra/Strategies": [
+      "'Ranged Tank': dropped off-hand Elysian spirit shield - Ascension crossbows is two-handed"
+    ],
     "Krystilia/Strategies": [
       "'Revenants': dropped off-hand Book of Law - Webweaver bow is two-handed"
     ],
     "Lizardman shaman/Strategies": [
-      "'Ranged': dropped off-hand Antler guard - Toxic blowpipe is two-handed",
-      "'Ranged': dropped off-hand Antler guard - Toxic blowpipe is two-handed",
-      "'Ranged': dropped off-hand Antler guard - Toxic blowpipe is two-handed"
+      "'Ranged': dropped off-hand Twisted buckler - Ascension crossbows is two-handed",
+      "'Ranged': dropped off-hand Twisted buckler - Ascension crossbows is two-handed",
+      "'Ranged': dropped off-hand Twisted buckler - Ascension crossbows is two-handed"
+    ],
+    "Mad Angel/Strategies": [
+      "'Melee': dropped off-hand Avernic defender - Obligator is two-handed"
     ],
     "Maggot King/Strategies": [
-      "1 unpaired {{Equipment}} in 'Ur-maggot larvae' ignored (no inventory in scope)"
+      "1 unpaired {{Equipment}} in 'Ur-maggot larvae' ignored (no inventory in scope)",
+      "'Ranged': dropped off-hand Twisted buckler - Ascension crossbows is two-handed",
+      "'Melee': dropped off-hand Avernic defender - Obligator is two-handed"
     ],
     "Metal dragons/Strategies": [
       "'Magic': dropped off-hand Tome of Earth - Tumeken's shadow is two-handed"
@@ -5280,7 +5313,7 @@
       "'Melee': dropped off-hand Avernic defender - Scythe of Vitur is two-handed"
     ],
     "Phosani's Nightmare/Strategies": [
-      "'Melee': dropped off-hand Avernic defender - Scythe of Vitur is two-handed",
+      "'Melee': dropped off-hand Avernic defender - Obligator is two-handed",
       "'Mage': dropped off-hand Tome of Fire - Tumeken's shadow is two-handed"
     ],
     "Revenants/Strategies": [
@@ -5292,8 +5325,8 @@
     "Royal Titans/Strategies": [
       "'Melee (Low Level)': dropped off-hand Dragon defender - Dual macuahuitl is two-handed",
       "'Ranged (Low Level)': dropped off-hand Antler guard - Eclipse atlatl is two-handed",
-      "'Melee (High level)': dropped off-hand Avernic defender - Scythe of Vitur is two-handed",
-      "'Ranged (High Level)': dropped off-hand Twisted buckler - Toxic blowpipe is two-handed"
+      "'Melee (High level)': dropped off-hand Avernic defender - Obligator is two-handed",
+      "'Ranged (High Level)': dropped off-hand Twisted buckler - Ascension crossbows is two-handed"
     ],
     "Rune dragon/Strategies": [
       "'Melee': dropped off-hand Elidinis' ward (f) - Tumeken's shadow is two-handed"
@@ -5304,9 +5337,10 @@
       "1 unpaired {{Equipment}} in '' ignored (2 equipment vs 1 inventory)"
     ],
     "Scurrius/Strategies": [
-      "'Ranged (mid level)': dropped off-hand Book of Law - Bone shortbow is two-handed",
+      "'Ranged (mid level)': dropped off-hand Antler guard - Bone shortbow is two-handed",
       "'Melee (high level)': dropped off-hand Avernic defender - Scythe of Vitur is two-handed",
-      "'Ranged (high level)': dropped off-hand Twisted buckler - Toxic blowpipe is two-handed"
+      "'Ranged (high level)': dropped off-hand Twisted buckler - Ascension crossbows is two-handed",
+      "'Magic (high level)': dropped off-hand Elidinis' ward (f) - Tumeken's shadow is two-handed"
     ],
     "Shellbane gryphon/Strategies": [
       "'Melee': dropped off-hand Avernic defender - Scythe of Vitur is two-handed",
@@ -5325,9 +5359,27 @@
       "1 unpaired {{Equipment}} in 'No Clothes pouch' ignored (2 equipment vs 1 inventory)",
       "1 unpaired {{Equipment}} in 'With Clothes pouch' ignored (2 equipment vs 1 inventory)"
     ],
+    "The Fractured Archive/Strategies": [
+      "2 unpaired {{Equipment}} in 'Enrage phase' ignored (no inventory in scope)",
+      "1 unpaired {{Equipment}} in 'Special attacks' ignored (no inventory in scope)",
+      "2 unpaired {{Equipment}} in 'Attack cycle' ignored (no inventory in scope)",
+      "1 unpaired {{Equipment}} in 'Enrage phase' ignored (no inventory in scope)",
+      "1 unpaired {{Equipment}} in 'Enrage phase' ignored (no inventory in scope)",
+      "1 unpaired {{Equipment}} in 'Roles and attack patterns' ignored (no inventory in scope)",
+      "1 unpaired {{Equipment}} in 'Corpse binding' ignored (no inventory in scope)",
+      "1 unpaired {{Equipment}} in 'Censers' ignored (no inventory in scope)",
+      "1 unpaired {{Equipment}} in 'Ocellus - phase 2' ignored (no inventory in scope)",
+      "2 unpaired {{Equipment}} in 'Ocellus - phase 4' ignored (no inventory in scope)",
+      "'Melee': dropped off-hand Avernic defender - Obligator is two-handed",
+      "'Ranged': dropped off-hand Twisted buckler - Ascension crossbows is two-handed",
+      "'Magic': dropped off-hand Elidinis' ward (f) - Tumeken's shadow is two-handed"
+    ],
     "The Hueycoatl/Strategies": [
       "1 unpaired {{Equipment}} in 'Melee' ignored (2 equipment vs 1 inventory)",
-      "'Melee': dropped off-hand Avernic defender - Scythe of Vitur is two-handed"
+      "'Melee': dropped off-hand Avernic defender - Obligator is two-handed"
+    ],
+    "The Leviathan/Strategies": [
+      "'Range': dropped off-hand Twisted buckler - Ascension crossbows is two-handed"
     ],
     "The Mimic/Strategies": [
       "'Magic': dropped off-hand Elidinis' ward (f) - Tumeken's shadow is two-handed",
@@ -5338,7 +5390,7 @@
       "'Totems': dropped off-hand Tome of Fire - Tumeken's shadow is two-handed"
     ],
     "The Whisperer/Strategies": [
-      "'Inventory recommendations': dropped off-hand Tome of Earth - Tumeken's shadow is two-handed"
+      "'Magic': dropped off-hand Tome of Earth - Tumeken's shadow is two-handed"
     ],
     "Theatre of Blood/Strategies": [
       "1 unpaired {{Equipment}} in 'Stacking 70s and 50s (advanced)' ignored (no inventory in scope)",
@@ -5349,21 +5401,22 @@
       "1 unpaired {{Equipment}} in 'Strategy' ignored (no inventory in scope)",
       "1 unpaired {{Equipment}} in 'Enrage phase' ignored (no inventory in scope)",
       "'Melee': dropped off-hand Avernic defender - Scythe of Vitur is two-handed",
+      "'Mage': dropped off-hand Elidinis' ward (f) - Zorya's tome is two-handed",
       "'Range': dropped off-hand Twisted buckler - Twisted bow is two-handed"
     ],
     "Thermonuclear smoke devil/Strategies": [
       "'Magic': dropped off-hand Elidinis' ward (f) - Tumeken's shadow is two-handed",
       "'Magic (redemption)': dropped off-hand Elidinis' ward (f) - Tumeken's shadow is two-handed",
-      "'Melee': dropped off-hand Avernic defender - Scythe of Vitur is two-handed",
-      "'Melee (redemption)': dropped off-hand Avernic defender - Scythe of Vitur is two-handed"
+      "'Melee': dropped off-hand Rondache - Scythe of Vitur is two-handed",
+      "'Melee (redemption)': dropped off-hand Rondache - Scythe of Vitur is two-handed"
     ],
     "Tombs of Amascut/Strategies": [
       "1 unpaired {{Equipment}} in 'Zebak, Guardian of Crondis' ignored (no inventory in scope)",
-      "1 unpaired {{Equipment}} in 'Kephri, Guardian of Scabaras' ignored (no inventory in scope)",
+      "2 unpaired {{Equipment}} in 'Kephri, Guardian of Scabaras' ignored (no inventory in scope)",
       "1 unpaired {{Equipment}} in 'Ba-Ba, Guardian of Apmeken' ignored (no inventory in scope)",
       "1 unpaired {{Equipment}} in 'Phase 1' ignored (no inventory in scope)",
       "2 unpaired {{Equipment}} in 'Obelisk's attacks' ignored (no inventory in scope)",
-      "1 unpaired {{Equipment}} in 'Enrage phase' ignored (no inventory in scope)",
+      "2 unpaired {{Equipment}} in 'Enrage phase' ignored (no inventory in scope)",
       "'Ranged': dropped off-hand Twisted buckler - Twisted bow is two-handed",
       "'Magic': dropped off-hand Elidinis' ward (f) - Tumeken's shadow is two-handed"
     ],
@@ -5371,18 +5424,21 @@
       "'Ranged': dropped off-hand Twisted buckler - Scorching bow is two-handed"
     ],
     "TzHaar Fight Cave/Strategies": [
-      "'Ranged': dropped off-hand Twisted buckler - Toxic blowpipe is two-handed",
+      "'Ranged': dropped off-hand Twisted buckler - Ascension crossbows is two-handed",
       "'Melee': dropped off-hand Avernic defender - Scythe of Vitur is two-handed",
       "'Magic only': dropped off-hand Elidinis' ward (f) - Tumeken's shadow is two-handed",
       "'Pure': dropped off-hand Book of Law - Toxic blowpipe is two-handed",
       "'Early-game iron': dropped off-hand Book of Law - Karil's crossbow is two-handed"
     ],
     "Vardorvis/Strategies": [
-      "'Normal': dropped off-hand Avernic defender - Soulreaper axe is two-handed",
-      "'Awakened': dropped off-hand Avernic defender - Soulreaper axe is two-handed"
+      "'Normal': dropped off-hand Rondache - Soulreaper axe is two-handed",
+      "'Awakened': dropped off-hand Rondache - Soulreaper axe is two-handed"
     ],
     "Venenatis/Strategies": [
       "'Ranged': dropped off-hand Twisted buckler - Webweaver bow is two-handed"
+    ],
+    "Vorkath/Strategies": [
+      "'Ranged': dropped off-hand Twisted buckler - Ascension crossbows is two-handed"
     ],
     "Vyrewatch Sentinel/Strategies": [
       "1 unpaired {{Equipment}} in 'DPS' ignored (2 equipment vs 1 inventory)",
@@ -5428,10 +5484,6 @@
     {
       "layout": "Abyss / Graceful",
       "reason": "The colossal pouch is made by stitching the small, medium, large and giant pouches together, which consumes them, so a player cannot carry both. It holds 40 essence in one inventory slot against 30 across four. The Abyss strategy page predates it and never mentions it; Guardians of the Rift lists both tiers."
-    },
-    {
-      "layout": "The Fractured Archive / Setup",
-      "reason": "Curated from launch-day play on 20 October 2026, because the wiki had no loadout for the raid yet. Min/maxed: the best overall item is worn for the whole raid (Twisted bow in Masori), and a switch earns an inventory slot only for a boss it is needed on. Crush is the weakest defence on nearly every boss, so a four-item melee swap (Scythe of vitur, the Inquisitor's hauberk and plateskirt, Amulet of rancour) covers the downed Guardian, Bork, Xarth's second phase and Ocellus's final quadrant, which requires melee. The Twinflame staff with a Tome of fire makes two utility casts: water on Xarth's corpses, air on Ezekiel's swords and earth on the Guardian battery. Those targets have Magic levels of 50-100, so the casts land from Masori without a mage switch. Tonalztics of Ralos is the spec, because Ocellus keeps defence reductions across phases. Sanfew serums cover Dreadnoth's venom tiles, and every other freed slot goes to supplies. Dropped as too small an upgrade for a slot: the mage armour switch (the casts are utility only), the Zaryte crossbow, Twisted buckler and ruby bolts (the Twisted bow out-damages them over a fight, and Ralos covers the spec), and the Infernal cape (+8 melee strength over Dizana's quiver, for a whole slot)."
     }
   ],
   "partialDoseAccepted": [
@@ -5695,6 +5747,7 @@
     "Prayer potion -> Prayer potion(4)",
     "Prayer regeneration potion -> Prayer regeneration potion(4)",
     "Ranging potion -> Ranging potion(4)",
+    "Rejuvenation potion -> Rejuvenation potion (4)",
     "Ring of dueling -> Ring of dueling(8)",
     "Sanfew serum -> Sanfew serum(4)",
     "Saradomin brew -> Saradomin brew(4)",
@@ -5774,6 +5827,7 @@
     "inventory 28 resolved via {{Cheap food}} (price-dependent)",
     "inventory 3 resolved via {{Cheap food}} (price-dependent)",
     "inventory 3 resolved via {{Cheap prayer}} (price-dependent)",
+    "inventory 4 resolved via {{Cheap food}} (price-dependent)",
     "inventory 4 resolved via {{Cheap prayer}} (price-dependent)",
     "inventory 5 resolved via {{Cheap food}} (price-dependent)",
     "inventory 5 resolved via {{Cheap prayer}} (price-dependent)",
