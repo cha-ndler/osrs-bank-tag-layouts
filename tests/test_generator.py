@@ -32,6 +32,7 @@ from encode import (  # noqa: E402
     split_layout,
     tag_name,
     tag_tail,
+    usable_ladders,
     zigzag_index,
     zigzag_layout,
 )
@@ -784,6 +785,20 @@ class TestAlternatives(unittest.TestCase):
         self.assertNotIn("shield", setup.equipment)
         self.assertEqual(
             setup.alternatives["shield"], ["Avernic defender", "Twisted buckler"]
+        )
+
+    def test_an_unfilled_slot_offers_no_ladder(self):
+        # Wintertodt's best neck is drawn with the picture of one scarf, which
+        # is not an item, so the slot stays empty. Its lower ranks still
+        # resolve, but the site never fills a slot the layout leaves empty.
+        self.assertEqual(
+            usable_ladders({"neck": [22111, 3853], "head": [1, 2]}, {"head": 1}),
+            {"head": [1, 2]},
+        )
+
+    def test_an_unworn_off_hand_keeps_its_ladder(self):
+        self.assertEqual(
+            usable_ladders({"shield": [1, 2]}, {"weapon": 3}), {"shield": [1, 2]}
         )
 
 
