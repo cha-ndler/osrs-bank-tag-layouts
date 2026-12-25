@@ -568,6 +568,20 @@ def choose_icon(setup: dict) -> str:
     return ""
 
 
+def usable_ladders(
+    ladders: dict[str, list[int]], equipment: dict[str, int]
+) -> dict[str, list[int]]:
+    """Only the ladders the site can step through.
+
+    When the wiki's first choice resolves to no item the slot is published
+    empty, while its lower ranks may still resolve. The site never fills a slot
+    the layout leaves empty, so that ladder would offer swaps that do nothing.
+    An off-hand is the exception: a two-handed weapon empties its slot, and the
+    ladder is what restores it when the weapon is stepped down.
+    """
+    return {s: ids for s, ids in ladders.items() if s in equipment or s == "shield"}
+
+
 def resolve_alternatives(
     client: WikiClient, jobs: list[dict], result_for: dict[str, dict],
     relay: dict[int, int],
@@ -634,7 +648,8 @@ def resolve_alternatives(
                     ids.append(item_id)
             if len(ids) > 1:
                 ladders[slot] = ids
-        result_for[job["key"]]["alternatives"] = ladders
+        entry = result_for[job["key"]]
+        entry["alternatives"] = usable_ladders(ladders, entry["equipment"])
 
 
 def resolve_switches(
