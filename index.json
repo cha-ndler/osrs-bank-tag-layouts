@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-25T17:14:18Z",
+  "generatedAt": "2026-12-28T16:02:19Z",
   "activityCount": 107,
-  "layoutCount": 363,
+  "layoutCount": 364,
   "activities": [
     {
       "activity": "Abyss",
@@ -480,8 +480,8 @@
       "slug": "metal-dragons",
       "file": "data/metal-dragons.json",
       "variantCount": 3,
-      "sourceRevId": 15325472,
-      "contentHash": "0467ad605eaec9b3"
+      "sourceRevId": 15441874,
+      "contentHash": "14f5e127d175ab4b"
     },
     {
       "activity": "Mithril dragon",
@@ -591,9 +591,9 @@
       "activity": "Scurrius",
       "slug": "scurrius",
       "file": "data/scurrius.json",
-      "variantCount": 6,
-      "sourceRevId": 15435394,
-      "contentHash": "495ce797664a8841"
+      "variantCount": 7,
+      "sourceRevId": 15442866,
+      "contentHash": "8b4a4feed4d1b471"
     },
     {
       "activity": "Shades of Mort'ton (minigame)",
@@ -736,8 +736,8 @@
       "slug": "thermonuclear-smoke-devil",
       "file": "data/thermonuclear-smoke-devil.json",
       "variantCount": 4,
-      "sourceRevId": 15434113,
-      "contentHash": "d182283c272c77e0"
+      "sourceRevId": 15443005,
+      "contentHash": "978ff59279fcb36b"
     },
     {
       "activity": "Tithe Farm",
